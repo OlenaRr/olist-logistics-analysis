@@ -17,8 +17,12 @@ Customer satisfaction is directly tied to retention and revenue. The objective o
 * Customer patience expires after 3 days of delay. The average rating drops from 4.1 (on-time) to 3.6 for delays of 1–3 days, then crashes to 2.2 for 4–7 days — the largest single drop in the dataset (~1.4 points). Beyond 7 days, scores collapse to 1.7.
 * States like MA, ES, PE, BA and RJ suffer from compounded issues originating from both poor seller fulfillment and last-mile delivery failures
 
-
-## Visual Proof:
+## Visual Highlights: 
+![H1 - Impact of Delivery Performance on Customer Satisfaction (Correlation)](visuals/h1_1.png)
+![H1 - Average Rating by Delivery Performance](visuals/h1_2.png)
+![H1 - Logistics Performance: SLA Fulfillment](visuals/h1_3.png)
+![H2 - Pareto Analysis: Concentration of Customer Dissatisfaction](visuals/h2.png)
+![H4 - Top 10 Worst States](visuals/h3.png)​
 
 
 ## Actionable Recommendations:
